@@ -1,4 +1,4 @@
-# Internship Task 2 - Frontend & Backend Integration
+# DecodeLabs Internship Task 2 - Frontend & Backend Integration
 
 ## 📌 Project Overview
 
